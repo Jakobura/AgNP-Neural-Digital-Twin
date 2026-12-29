@@ -33,3 +33,9 @@ Machine-readable citation information is provided in [CITATION.cff](CITATION.cff
 ## Data reuse
 
 Refer to the Zenodo record for the applicable dataset license and conditions for reuse and redistribution. No separate dataset license is asserted by this GitHub repository.
+
+## LinkedIn portfolio
+
+**Project title:** AgNP Neural Digital Twin — Physics-Chemistry-Materials-Informed AI
+
+Listed in the Projects section of [John Onyango Agumba’s LinkedIn profile](https://www.linkedin.com/in/john-agumba-jakobura/).
