@@ -2,7 +2,7 @@
 
 **A Physics-Chemistry-Materials-Informed Neural Digital Twin for Autonomous Design, Characterization, and Optimization of Green-Synthesized Antibacterial Silver Nanoparticles**
 
-This repository provides a GitHub reference to the research dataset authored by **John Onyango Agumba** and **F. Okumu**, deposited in Zenodo.
+This repository contains the research code and datasets supplied by the authors, alongside a reference to the dataset authored by **John Onyango Agumba** and **F. Okumu**, deposited in Zenodo.
 
 ## Dataset information
 
@@ -17,7 +17,12 @@ This repository provides a GitHub reference to the research dataset authored by 
 
 ## Access the dataset
 
-Visit the [Zenodo record](https://doi.org/10.5281/zenodo.21798480) to obtain the original dataset and its associated documentation. The dataset files are not currently mirrored in this GitHub repository. The bibliographic details above are supplied by the authors; consult the Zenodo record for the authoritative file list and version information.
+Visit the [Zenodo record](https://doi.org/10.5281/zenodo.21798480) to obtain the original dataset and its associated documentation. This GitHub repository includes the authors' supplied Jupyter notebook and 12 CSV datasets. Consult the Zenodo record for authoritative deposit metadata, licensing and version information. The GitHub files have not been independently compared with the Zenodo deposit.
+
+## Repository contents
+
+- [`PCMINN_DT Jupyter Notebook.ipynb`](PCMINN_DT%20Jupyter%20Notebook.ipynb): research notebook.
+- [`Datasets/`](Datasets/): 12 CSV files including the Monte Carlo population, virtual dataset, best conditions, model comparison, loss summaries, property metrics and stacking weights.
 
 ## Citation
 
@@ -27,4 +32,4 @@ Machine-readable citation information is provided in [CITATION.cff](CITATION.cff
 
 ## Data reuse
 
-Refer to the Zenodo record for the applicable dataset license and conditions for reuse and redistribution. No separate dataset license is asserted by this GitHub reference.
+Refer to the Zenodo record for the applicable dataset license and conditions for reuse and redistribution. No separate dataset license is asserted by this GitHub repository.

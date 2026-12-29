@@ -1,0 +1,5 @@
+Module,Scientific Constraint,Final Residual Loss
+PINN,Diffusion-reaction silver-ion transport,0.004067698493599892
+ChINN,Ag+ phytochemical reduction kinetics,4.495969392337429e-07
+MINN Growth,Nanoparticle radius growth law,0.04219415783882141
+MINN Aggregation,Smoluchowski-type aggregation law,7.411371825583046e-06
