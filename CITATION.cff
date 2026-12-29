@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the original Zenodo deposit."
+type: dataset
+title: "A Physics-Chemistry-Materials-Informed Neural Digital Twin for Autonomous Design, Characterization, and Optimization of Green-Synthesized Antibacterial Silver Nanoparticles"
+authors:
+  - family-names: "Agumba"
+    given-names: "John Onyango"
+  - family-names: "Okumu"
+    given-names: "F."
+version: "1"
+date-released: 2026-08-05
+doi: "10.5281/zenodo.21798480"
+url: "https://doi.org/10.5281/zenodo.21798480"
+repository-code: "https://github.com/Jakobura/AgNP-Neural-Digital-Twin"
