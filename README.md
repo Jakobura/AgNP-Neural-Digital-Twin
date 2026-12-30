@@ -46,3 +46,11 @@ Refer to the Zenodo record for the applicable dataset license and conditions for
 **Project title:** AgNP Neural Digital Twin — Physics-Chemistry-Materials-Informed AI
 
 Listed in the Projects section of [John Onyango Agumba’s LinkedIn profile](https://www.linkedin.com/in/john-agumba-jakobura/).
+
+
+## Research collaboration and reuse
+
+- [Research profile and related projects](https://github.com/Jakobura) · [ORCID](https://orcid.org/0000-0003-1990-9137)
+- [Contributing and research collaboration](CONTRIBUTING.md)
+- [Data access, provenance and limitations](DATA.md)
+
