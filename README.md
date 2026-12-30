@@ -30,6 +30,13 @@ Agumba, J. O., & Okumu, F. (2026). *A Physics-Chemistry-Materials-Informed Neura
 
 Machine-readable citation information is provided in [CITATION.cff](CITATION.cff).
 
+## Related peer-reviewed publications
+
+1. Agumba, J. O., & Okumu, F. (2026). *A physics-chemistry-materials-informed neural digital twin for autonomous design, characterization, and optimization of green-synthesized antibacterial silver nanoparticles*. **Applied Physics A, 132**, Article 1055. Published 22 September 2026. [DOI: 10.1007/s00339-026-10091-6](https://doi.org/10.1007/s00339-026-10091-6).
+   - Associated research publication for this repository's neural digital twin and Zenodo dataset. The study evaluated the framework on simulated, physically consistent data before experimental calibration and validation.
+2. Agumba, J. O., et al. (2026). *Silver nanoparticle kinetics: plasmonic and quantum confinement modeling*. **Applied Physics A, 132**, Article 115. Published 21 January 2026. [DOI: 10.1007/s00339-026-09291-x](https://doi.org/10.1007/s00339-026-09291-x).
+   - Related computational study of silver nanoparticle formation and optical behavior. This link is a related publication; the repository does not claim to contain its complete source code or dataset.
+
 ## Data reuse
 
 Refer to the Zenodo record for the applicable dataset license and conditions for reuse and redistribution. No separate dataset license is asserted by this GitHub repository.
