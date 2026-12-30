@@ -1,0 +1,3 @@
+# Data access and provenance
+
+The repository contains 12 supplied CSVs in [Datasets/](Datasets/) and a research notebook. The authoritative dataset deposit is [Zenodo DOI 10.5281/zenodo.21798480](https://doi.org/10.5281/zenodo.21798480), version 1, by John Onyango Agumba and F. Okumu. Consult the deposit for terms and cite the dataset and [paper](https://doi.org/10.1007/s00339-026-10091-6). The GitHub snapshot has not been independently matched to the deposit; verify checksums and provenance before merging or redistributing files. The associated study used simulated, physically consistent data prior to experimental calibration and validation.
