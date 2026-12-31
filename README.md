@@ -54,3 +54,7 @@ Listed in the Projects section of [John Onyango Agumba’s LinkedIn profile](htt
 - [Contributing and research collaboration](CONTRIBUTING.md)
 - [Data access, provenance and limitations](DATA.md)
 
+
+## Reproducibility and examples
+
+See [reproducible examples and verification guidance](examples/README.md). These demonstrate the documented workflow and do not establish independent scientific validation.
