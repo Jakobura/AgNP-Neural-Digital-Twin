@@ -1,5 +1,7 @@
 # AgNP Neural Digital Twin — Research Dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25817633.svg)](https://doi.org/10.5281/zenodo.25817633)
+
 **A Physics-Chemistry-Materials-Informed Neural Digital Twin for Autonomous Design, Characterization, and Optimization of Green-Synthesized Antibacterial Silver Nanoparticles**
 
 This repository contains the research code and datasets supplied by the authors, alongside a reference to the dataset authored by **John Onyango Agumba** and **F. Okumu**, deposited in Zenodo.
@@ -66,3 +68,7 @@ See [reproducible examples and verification guidance](examples/README.md). These
 - Independent reproducibility and collaboration: [open research issue](https://github.com/Jakobura/AgNP-Neural-Digital-Twin/issues/1).
 
 This is a research pre-release, not a production-ready or independently validated release. Existing licensing terms remain unchanged.
+
+## Archived software citation
+
+The exact GitHub release [v0.1.0-rc.1](https://github.com/Jakobura/AgNP-Neural-Digital-Twin/releases/tag/v0.1.0-rc.1) is archived on Zenodo: **[10.5281/zenodo.25817633](https://doi.org/10.5281/zenodo.25817633)**. Cite this DOI when using that specific software archive. The original dataset DOI (10.5281/zenodo.21798480) remains distinct and should be cited when using that dataset.
